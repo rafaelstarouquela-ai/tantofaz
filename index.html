@@ -1,0 +1,150 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f5f4f0">
+  <title>Finalizar compra | Casa Forma</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="#" aria-label="Casa Forma - início">
+      <span class="brand-mark" aria-hidden="true">c.</span>
+      <span>casa<span class="brand-light">forma</span></span>
+    </a>
+    <div class="secure-note"><span class="lock-icon" aria-hidden="true">◆</span> Compra segura</div>
+  </header>
+
+  <main class="page-shell">
+    <nav class="breadcrumbs" aria-label="Etapas da compra">
+      <span>Carrinho</span><span class="crumb-divider">/</span>
+      <span class="current">Pagamento</span><span class="crumb-divider">/</span>
+      <span>Confirmação</span>
+    </nav>
+
+    <div class="page-heading">
+      <div>
+        <p class="eyebrow">QUASE LÁ</p>
+        <h1>Finalize seu pedido</h1>
+        <p class="subtitle">Um último passo para deixar sua casa ainda mais sua.</p>
+      </div>
+      <div class="step-badge"><span>02</span> de 03</div>
+    </div>
+
+    <div class="checkout-grid">
+      <section class="payment-panel" aria-labelledby="payment-title">
+        <div class="section-title">
+          <div class="section-icon" aria-hidden="true">↗</div>
+          <div>
+            <h2 id="payment-title">Forma de pagamento</h2>
+            <p>Seus dados são protegidos e criptografados.</p>
+          </div>
+        </div>
+
+        <div class="payment-choice">
+          <div class="radio-checked" aria-hidden="true"><span></span></div>
+          <div class="card-symbol" aria-hidden="true"><span></span><span></span></div>
+          <span class="credit-label">Cartão de crédito</span>
+          <div class="card-brands" aria-label="Bandeiras aceitas">
+            <span class="visa">VISA</span><span class="mastercard"><i></i><i></i></span>
+          </div>
+        </div>
+
+        <form id="checkout-form" novalidate>
+          <div class="field">
+            <label for="card-number">Número do cartão</label>
+            <div class="input-wrap card-number-wrap">
+              <input id="card-number" name="cardNumber" type="text" inputmode="numeric"
+                autocomplete="cc-number" placeholder="0000 0000 0000 0000" maxlength="19"
+                aria-describedby="card-number-error" required>
+              <span class="input-trailing" aria-hidden="true">▰</span>
+            </div>
+            <small class="field-error" id="card-number-error"></small>
+          </div>
+
+          <div class="field">
+            <label for="card-name">Nome impresso no cartão</label>
+            <input id="card-name" name="cardName" type="text" autocomplete="cc-name"
+              placeholder="Ex.: MARIA DA SILVA" aria-describedby="card-name-error" required>
+            <small class="field-error" id="card-name-error"></small>
+          </div>
+
+          <div class="field-row">
+            <div class="field">
+              <label for="card-expiry">Validade</label>
+              <input id="card-expiry" name="cardExpiry" type="text" inputmode="numeric"
+                autocomplete="cc-exp" placeholder="MM/AA" maxlength="5"
+                aria-describedby="card-expiry-error" required>
+              <small class="field-error" id="card-expiry-error"></small>
+            </div>
+            <div class="field">
+              <label for="card-cvc">Código de segurança</label>
+              <div class="input-wrap">
+                <input id="card-cvc" name="cardCvc" type="text" inputmode="numeric"
+                  autocomplete="cc-csc" placeholder="CVC"
+                  aria-describedby="card-cvc-error" required>
+                <span class="input-trailing cvc-help" title="3 dígitos no verso do cartão" aria-label="3 dígitos no verso do cartão">?</span>
+              </div>
+              <small class="field-error" id="card-cvc-error"></small>
+            </div>
+          </div>
+
+          <div class="secure-inline"><span aria-hidden="true">▣</span> Seus dados de pagamento não são armazenados.</div>
+          <div id="payment-result" class="payment-result" role="status" aria-live="polite" hidden></div>
+
+          <button class="pay-button" type="submit">
+            <span>Finalizar pedido</span><span class="button-arrow" aria-hidden="true">→</span>
+          </button>
+          <p class="terms">Ao finalizar, você concorda com nossos <a href="#termos">termos de compra</a>.</p>
+        </form>
+      </section>
+
+      <aside class="order-panel" aria-labelledby="order-title">
+        <div class="order-heading">
+          <h2 id="order-title">Seu pedido</h2>
+          <span class="item-count" id="item-count">2 itens</span>
+        </div>
+        <div class="cart-items" id="cart-items">
+          <article class="cart-item">
+            <div class="product-art vase-art" aria-hidden="true"><span></span></div>
+            <div class="product-info">
+              <h3>Vaso orgânico areia</h3>
+              <p>Cerâmica · Médio</p>
+              <span class="quantity">Qtd. 1</span>
+            </div>
+            <strong>R$ 189,00</strong>
+          </article>
+          <article class="cart-item">
+            <div class="product-art lamp-art" aria-hidden="true"><span></span></div>
+            <div class="product-info">
+              <h3>Luminária Aura</h3>
+              <p>Madeira natural · Bivolt</p>
+              <span class="quantity">Qtd. 1</span>
+            </div>
+            <strong>R$ 329,00</strong>
+          </article>
+        </div>
+
+        <div class="discount-entry">
+          <span aria-hidden="true">◇</span><span>Tem um cupom?</span><a href="#cupom">Adicionar</a>
+        </div>
+
+        <div class="price-breakdown">
+          <div><span>Subtotal</span><span>R$ 518,00</span></div>
+          <div><span>Entrega</span><span class="free-shipping">Grátis</span></div>
+        </div>
+        <div class="total-row"><span>Total</span><div><strong>R$ 518,00</strong><small>em até 3x de R$ 172,67 sem juros</small></div></div>
+        <div class="delivery-note"><span aria-hidden="true">⌖</span><span>Entrega estimada<br><strong>em até 5 dias úteis</strong></span></div>
+        <div class="reassurance"><span aria-hidden="true">♡</span> Feito para durar. Escolhido por você.</div>
+      </aside>
+    </div>
+
+    <footer class="page-footer"><span>© 2025 Casa Forma</span><span>Privacidade&nbsp;&nbsp; · &nbsp;&nbsp;Ajuda</span></footer>
+  </main>
+</body>
+</html>
